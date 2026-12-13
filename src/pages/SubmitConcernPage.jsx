@@ -308,7 +308,7 @@ export function SubmitConcernPage() {
           <p className="mt-1 text-xs text-slate-500">
             Share your situation once as{' '}
             <span className="font-semibold text-slate-700">{currentUser.name}</span>.
-            UniConnect routes the right teams together on one Case ID.
+            COHESARA routes the right teams together on one Case ID.
           </p>
 
           <div className="mt-4 grid grid-cols-2 gap-2">
@@ -412,7 +412,7 @@ export function SubmitConcernPage() {
                         You are not alone — immediate human support is ready for you
                       </p>
                       <p className="mt-1">
-                        UniConnect has automatically flagged <strong>High Priority</strong>{' '}
+                        COHESARA has automatically flagged <strong>High Priority</strong>{' '}
                         and routed your request straight to <strong>Safeguarding &amp; Crisis</strong>.
                         Call <strong>14416</strong> (Tele-MANAS) or Campus Crisis at <strong>ext. 5555</strong> anytime.
                       </p>

@@ -23,7 +23,7 @@ async function switchViaPortal(user, targetRole) {
   await signInStaffOnTab(user, targetRole);
 }
 
-describe('UniConnect End-to-End Flows (Track 03: Joined-Up Case Management)', () => {
+describe('COHESARA End-to-End Flows (Track 03: Joined-Up Case Management)', () => {
   beforeEach(() => {
     localStorage.clear();
     window.history.pushState({}, '', '/');
@@ -34,11 +34,11 @@ describe('UniConnect End-to-End Flows (Track 03: Joined-Up Case Management)', ()
     const { unmount } = render(<App />);
 
     // 1. Sign in as Student A: Sriram Reddy
-    expect(screen.getByText(/Sign in to UniConnect/i)).toBeInTheDocument();
+    expect(screen.getByText(/Sign in to COHESARA/i)).toBeInTheDocument();
     await user.type(screen.getByLabelText(/Full Name/i), 'Sriram Reddy');
     await user.type(screen.getByLabelText(/Student ID/i), 'STU-2026-801');
     await user.type(screen.getByLabelText(/Program \/ Major/i), 'B.Tech Computer Science');
-    await user.click(screen.getByRole('button', { name: /Continue to UniConnect/i }));
+    await user.click(screen.getByRole('button', { name: /Continue to COHESARA/i }));
 
     expect(
       await screen.findByRole('heading', {
@@ -230,7 +230,7 @@ describe('UniConnect End-to-End Flows (Track 03: Joined-Up Case Management)', ()
     await user.click(screen.getByRole('button', { name: /Switch Portal/i }));
     await user.type(screen.getByLabelText(/Full Name/i), 'Sravya Reddy');
     await user.type(screen.getByLabelText(/Student ID/i), 'STU-2026-104');
-    await user.click(screen.getByRole('button', { name: /Continue to UniConnect/i }));
+    await user.click(screen.getByRole('button', { name: /Continue to COHESARA/i }));
 
     await user.click(screen.getAllByRole('link', { name: /My Support/i })[0]);
     await user.click(screen.getByRole('button', { name: /UC-1002/i }));
@@ -265,12 +265,12 @@ describe('UniConnect End-to-End Flows (Track 03: Joined-Up Case Management)', ()
 
     window.history.pushState({}, '', '/dashboard');
     render(<App />);
-    expect(await screen.findByText(/Sign in to UniConnect/i)).toBeInTheDocument();
+    expect(await screen.findByText(/Sign in to COHESARA/i)).toBeInTheDocument();
 
     // Sign in as Sai Charan Varma (has resolved UC-1005)
     await user.type(screen.getByLabelText(/Full Name/i), 'Sai Charan Varma');
     await user.type(screen.getByLabelText(/Student ID/i), 'STU-2026-415');
-    await user.click(screen.getByRole('button', { name: /Continue to UniConnect/i }));
+    await user.click(screen.getByRole('button', { name: /Continue to COHESARA/i }));
 
     await user.click(screen.getAllByRole('link', { name: /My Support/i })[0]);
     expect(
@@ -382,7 +382,7 @@ describe('UniConnect End-to-End Flows (Track 03: Joined-Up Case Management)', ()
 
     await user.type(screen.getByLabelText(/Full Name/i), 'Tejaswi Rao');
     await user.type(screen.getByLabelText(/Student ID/i), 'STU-2026-990');
-    await user.click(screen.getByRole('button', { name: /Continue to UniConnect/i }));
+    await user.click(screen.getByRole('button', { name: /Continue to COHESARA/i }));
 
     await user.click(screen.getAllByRole('link', { name: /Get Support/i })[0]);
 

@@ -1,8 +1,8 @@
-# UniConnect — Joined-Up Student Case Management
+# COHESARA — Joined-Up Student Case Management
 
 > **One Track (03). One User (Case Coordinator & Support Teams). One Shared Case View.**
 
-**UniConnect** is a React + Vite + Tailwind CSS prototype built for **ServiceNow Virtual Co-Innovation Day — Track 03: Joined-Up Case Management** (*"Connect support teams around a shared view"*).
+**COHESARA** is a React + Vite + Tailwind CSS prototype built for **ServiceNow Virtual Co-Innovation Day — Track 03: Joined-Up Case Management** (*"Connect support teams around a shared view"*).
 
 ---
 
@@ -19,7 +19,7 @@ Without a shared view across support teams:
 
 ## 2. The Focused Track 03 Solution
 
-UniConnect gives **Case Coordinators and all 12 department specialists** one shared workspace around a single unified **Case ID** (`UC-1001`, etc.):
+COHESARA gives **Case Coordinators and all 12 department specialists** one shared workspace around a single unified **Case ID** (`UC-1001`, etc.):
 
 1. **Case Coordinator Shared View (`Case Coordinator`)** — Aggregates every cross-department case, pending warm referral, and SLA escalation in one cockpit, with **1-click Lens Switching** across involved teams.
 2. **Connected Departments Matrix & Shared Action Items** — Shows every assigned team, owner, status, and cross-team `@mentions` under one Case ID so nothing falls between departments.

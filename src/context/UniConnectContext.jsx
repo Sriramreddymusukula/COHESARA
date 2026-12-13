@@ -210,7 +210,7 @@ export function UniConnectProvider({ children }) {
             id: `tl-auto-esc-${Date.now()}-${idx}`,
             timestamp: now,
             actorTeam: 'System',
-            actorName: 'UniConnect SLA Monitor',
+            actorName: 'COHESARA SLA Monitor',
             title: `Auto-escalated overdue ${t.team} task to Coordinator`,
             note: `Task owned by ${t.owner} passed its SLA deadline and alerted ${c.coordinator} (${c.coordinatorTeam}).`,
             status: c.overallStatus,
@@ -368,7 +368,7 @@ export function UniConnectProvider({ children }) {
 
       const leadTask =
         tasks.find((t) => t.team === coordinatorDepartment) || tasks[0];
-      const coordinator = leadTask ? leadTask.owner : 'UniConnect Coordinator';
+      const coordinator = leadTask ? leadTask.owner : 'COHESARA Coordinator';
       const coordinatorTeam = leadTask ? leadTask.team : 'Academic Advising';
 
       const overallStatus = computeOverallStatus(tasks);
@@ -397,7 +397,7 @@ export function UniConnectProvider({ children }) {
           id: `tl-${Date.now()}-2`,
           timestamp: new Date(Date.now() + 1000).toISOString(),
           actorTeam: 'System',
-          actorName: 'UniConnect Automation',
+          actorName: 'COHESARA Automation',
           title: `Parallel routing across ${tasks.length} of ${CATEGORIES.length} departments (${smart.priority} Priority)`,
           note: `Coordinator: ${coordinator} (${coordinatorTeam}). Assigned simultaneously to ${teamNames} under Case ${caseId}.`,
           status: 'Assigned',
@@ -410,7 +410,7 @@ export function UniConnectProvider({ children }) {
           id: `tl-${Date.now()}-3`,
           timestamp: new Date(Date.now() + 1500).toISOString(),
           actorTeam: 'System',
-          actorName: 'UniConnect Crisis Safety',
+          actorName: 'COHESARA Crisis Safety',
           title: 'Immediate Safeguarding & Crisis routing triggered',
           note: 'Urgent wellbeing language detected — routed straight to a human Safeguarding specialist at High Priority.',
           status: 'Assigned',

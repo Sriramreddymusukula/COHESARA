@@ -170,7 +170,7 @@ export function SignInPage() {
                   </span>
                 </div>
                 <h2 className="mt-1.5 font-display text-xl font-bold text-slate-900">
-                  Sign in to UniConnect
+                  Sign in to COHESARA
                 </h2>
                 <p className="mt-1 text-xs text-slate-500">
                   Students only see their own support requests and updates — never staff or other students&apos; portals.
@@ -242,7 +242,7 @@ export function SignInPage() {
                     type="submit"
                     className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#0f2942] px-4 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#163a5f]"
                   >
-                    <span>Continue to UniConnect</span>
+                    <span>Continue to COHESARA</span>
                     <ArrowRight className="h-4 w-4" />
                   </button>
                 </form>

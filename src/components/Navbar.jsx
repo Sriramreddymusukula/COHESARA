@@ -99,7 +99,7 @@ export function Navbar() {
           </div>
           <div>
             <span className="uniconnect-brand-name font-display text-lg font-bold tracking-tight text-[#0f2942]">
-              UniConnect
+              COHESARA
             </span>
             <span className="uniconnect-brand-tagline hidden text-[11px] font-medium text-teal-700 xl:block">
               {isStaffOrAdmin

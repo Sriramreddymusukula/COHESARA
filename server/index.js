@@ -101,7 +101,7 @@ function cleanJsonResponse(rawText = '') {
 }
 
 app.get('/', (req, res) => {
-  res.json({ message: 'UniConnect AI backend is running!', model: GEMINI_MODEL });
+  res.json({ message: 'COHESARA AI backend is running!', model: GEMINI_MODEL });
 });
 
 app.get('/api/health', (req, res) => {
@@ -131,7 +131,7 @@ app.post('/api/analyze-case', async (req, res) => {
       (d) => `- "${d.team}" (${d.isConfidential ? 'Confidential' : 'Standard'}): ${d.scope}`
     ).join('\n');
 
-    const prompt = `You are UniConnect's university student-support triage and case-routing assistant (Track 03: Joined-Up Case Management).
+    const prompt = `You are COHESARA's university student-support triage and case-routing assistant (Track 03: Joined-Up Case Management).
 
 Analyze the student's concern and return ONLY valid JSON matching this exact schema:
 {
@@ -462,5 +462,5 @@ ${JSON.stringify((Array.isArray(collaborationNotes) ? collaborationNotes : []).s
 });
 
 app.listen(PORT, () => {
-  console.log(`UniConnect AI backend running at http://localhost:${PORT} (${GEMINI_MODEL})`);
+  console.log(`COHESARA AI backend running at http://localhost:${PORT} (${GEMINI_MODEL})`);
 });

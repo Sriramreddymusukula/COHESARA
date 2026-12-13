@@ -29,7 +29,7 @@ function EventLog({ entries = [], notifications = [] }) {
           {sorted.map((entry) => (
             <li key={entry.id}>
               <span className="guided-process-event-mark"><Check size={12} /></span>
-              <div><p className="guided-process-event-actor">{entry.actorTeam === 'System' ? 'UniConnect System' : entry.actorTeam === 'Student' ? 'Student' : 'Support team'} · {formatDate(entry.timestamp)}</p><h3>{entry.title}</h3><p>{entry.note}</p></div>
+              <div><p className="guided-process-event-actor">{entry.actorTeam === 'System' ? 'COHESARA System' : entry.actorTeam === 'Student' ? 'Student' : 'Support team'} · {formatDate(entry.timestamp)}</p><h3>{entry.title}</h3><p>{entry.note}</p></div>
             </li>
           ))}
         </ol>
@@ -203,7 +203,7 @@ export function GuidedProcessDemoPage() {
 
       <div className="guided-process-layout">
         <main className="guided-process-main">
-          <div className="guided-process-stage-head"><span>Stage {stage} of 7</span><span className="guided-process-actor">{stage === 2 ? 'UniConnect System' : stage === 7 ? 'Admin view' : stage === 3 || stage === 4 ? 'Tuition & Billing' : stage === 5 ? getStudentNeedLabel(referralTeam) : 'Student'}</span></div>
+          <div className="guided-process-stage-head"><span>Stage {stage} of 7</span><span className="guided-process-actor">{stage === 2 ? 'COHESARA System' : stage === 7 ? 'Admin view' : stage === 3 || stage === 4 ? 'Tuition & Billing' : stage === 5 ? getStudentNeedLabel(referralTeam) : 'Student'}</span></div>
 
           {stage === 1 && (
             <section className="guided-process-panel">
@@ -230,7 +230,7 @@ export function GuidedProcessDemoPage() {
 
           {stage === 2 && caseItem && (
             <section className="guided-process-panel">
-              <p className="page-eyebrow">UniConnect system · actual case state</p>
+              <p className="page-eyebrow">COHESARA system · actual case state</p>
               <div className="guided-process-case-heading"><h2 className="font-display text-2xl">Request {caseItem.id}</h2><span className="guided-process-priority">{caseItem.priority} priority</span></div>
               <p className="mt-2 text-sm leading-relaxed text-slate-600">The system created one case, assigned the support people, selected a coordinator, and set the first expected update.</p>
               <div className="guided-process-summary-grid mt-4"><div><small>Coordinator</small><strong>{caseItem.coordinator}</strong><span>{getStudentNeedLabel(caseItem.coordinatorTeam)}</span></div><div><small>Next update expected</small><strong>{formatDate(caseItem.nextExpectedUpdate?.expectedBy)}</strong><span>From {getStudentNeedLabel(caseItem.nextExpectedUpdate?.department)}</span></div></div>
@@ -290,7 +290,7 @@ export function GuidedProcessDemoPage() {
               <p className="page-eyebrow">Track 03 impact · Shared Case View</p><h2 className="mt-1 font-display text-xl">12 fragmented teams connected around one Case ID</h2>
               <p className="mt-2 text-sm leading-relaxed text-slate-600">Instead of a 3-week sequential handoff where Sravya repeats her story at multiple desks, all teams coordinate inside <strong>{caseItem.id}</strong> while clinical privacy stays locked inside Counselling.</p>
               <div className="guided-process-summary-grid mt-4">
-                <div><small>Before UniConnect</small><strong>3-week fragmented wait</strong><span>Story repeated at every office</span></div>
+                <div><small>Before COHESARA</small><strong>3-week fragmented wait</strong><span>Story repeated at every office</span></div>
                 <div><small>With Track 03 Shared View</small><strong>1 unified Case ({caseItem.id})</strong><span>{caseItem.tasks.length} teams aligned · {referral?.status || 'Pending'} handoff</span></div>
               </div>
               <div className="mt-4 flex flex-wrap gap-2">
@@ -305,7 +305,7 @@ export function GuidedProcessDemoPage() {
         <EventLog entries={caseItem?.timeline || []} notifications={caseNotifications} />
       </div>
 
-      <div className="guided-process-global-nav"><span>Active view: <strong>{stage === 2 ? 'UniConnect System' : activeRole}</strong></span><button type="button" onClick={handleExit}>Exit to student home</button></div>
+      <div className="guided-process-global-nav"><span>Active view: <strong>{stage === 2 ? 'COHESARA System' : activeRole}</strong></span><button type="button" onClick={handleExit}>Exit to student home</button></div>
     </div>
   );
 }

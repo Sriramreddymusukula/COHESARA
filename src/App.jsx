@@ -119,7 +119,7 @@ function AppShell() {
       </main>
       <footer className="app-footer border-t border-slate-200/80 bg-white py-5 text-center text-xs text-slate-500">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
-          <span className="font-semibold text-[#0f2942]">UniConnect</span> — A
+          <span className="font-semibold text-[#0f2942]">COHESARA</span> — A
           place to find support, make a plan, and take the next step.
         </div>
       </footer>
